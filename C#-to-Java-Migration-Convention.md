@@ -18,3 +18,8 @@
 * object equals
 * operator overloads
 
+## Exceptions
+
+ * -> IllegalArgumentException
+ * -> IndexOutOfBoundsException
+ * -> NullPointerException
